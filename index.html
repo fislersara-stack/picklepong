@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Backyard Pickle Pong</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <section id="start-screen" class="screen card active">
+      <div class="title-wrap">
+        <img src="logo.png" alt="Backyard Westport logo" class="brand-logo" />
+        <h1>Backyard<br />Pickle Pong</h1>
+      </div>
+      <p class="tagline">Classic pong with a pickle slice rally on a Backyard blue court.</p>
+      <div class="rules">
+        <p>Slide your paddle on the right side.</p>
+        <p>First to <strong>7</strong> wins the match.</p>
+        <p>Keep the pickle slice in play.</p>
+      </div>
+      <button id="start-btn" class="btn primary">Start Pickle Pong</button>
+    </section>
+
+    <section id="game-screen" class="screen">
+      <header class="hud card">
+        <div class="score-box">
+          <span>House</span>
+          <strong id="left-score">0</strong>
+        </div>
+        <div class="score-box center-box">
+          <span>Backyard Pickle Pong</span>
+          <strong id="status-text">Ready to rally</strong>
+        </div>
+        <div class="score-box">
+          <span>You</span>
+          <strong id="right-score">0</strong>
+        </div>
+      </header>
+
+      <section class="court-card card">
+        <canvas id="game-canvas" width="360" height="540" aria-label="Backyard Pickle Pong game"></canvas>
+        <div class="controls-note">Drag your finger up and down on the court.</div>
+      </section>
+    </section>
+
+    <section id="game-over-screen" class="screen card">
+      <div class="title-wrap small">
+        <img src="logo.png" alt="" class="brand-logo brand-logo-small" />
+        <h2 id="winner-text">You Win!</h2>
+      </div>
+      <p id="final-score-text" class="tagline">Final Score: You 7 - 4 House</p>
+      <button id="play-again-btn" class="btn primary">Play Again</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
